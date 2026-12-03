@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" role="img" aria-labelledby="title desc">
+<title id="title">Privacy protection illustration</title><desc id="desc">A large shield protects a user profile card and a small lock symbol.</desc>
+<defs><linearGradient id="shield" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#83b1ff"/><stop offset="1" stop-color="#2864d7"/></linearGradient></defs>
+<circle cx="210" cy="170" r="145" fill="#edf4ff"/><path d="M210 42l105 40v78c0 73-47 119-105 144-58-25-105-71-105-144V82z" fill="url(#shield)"/>
+<path d="M210 65l82 31v64c0 57-34 94-82 117-48-23-82-60-82-117V96z" fill="none" stroke="#d8e7ff" stroke-width="4"/>
+<rect x="154" y="113" width="112" height="126" rx="14" fill="#fff"/><circle cx="210" cy="153" r="22" fill="#dce9ff"/><path d="M172 211c5-33 71-33 76 0" fill="#dce9ff"/>
+<rect x="283" y="208" width="67" height="61" rx="13" fill="#173f8e" stroke="#fff" stroke-width="5"/><path d="M300 208v-13a16 16 0 0132 0v13" fill="none" stroke="#173f8e" stroke-width="9"/><circle cx="316" cy="236" r="5" fill="#fff"/><path d="M316 241v10" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<circle cx="85" cy="100" r="9" fill="#f6bd4b"/><circle cx="340" cy="83" r="7" fill="#69c9ad"/><path d="M69 250l17-17 17 17M60 267h52" stroke="#8bb2ef" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

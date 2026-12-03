@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-labelledby="title desc">
+<title id="title">Connected digital world</title><desc id="desc">A blue globe with connection lines and small communication and security symbols.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#79aaff"/><stop offset="1" stop-color="#2864d7"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="15" stdDeviation="15" flood-color="#244a88" flood-opacity=".15"/></filter></defs>
+<circle cx="300" cy="260" r="205" fill="#e1ecff"/><circle cx="300" cy="260" r="165" fill="url(#g)" filter="url(#s)"/>
+<ellipse cx="300" cy="260" rx="72" ry="165" fill="none" stroke="#c7dcff" stroke-width="3" opacity=".8"/><path d="M140 260h320M165 190h270M165 330h270" stroke="#c7dcff" stroke-width="3" fill="none" opacity=".8"/>
+<path d="M190 165c35 32 70 45 110 45s75-13 110-45M190 355c35-32 70-45 110-45s75 13 110 45" fill="none" stroke="#c7dcff" stroke-width="3"/>
+<path d="M220 210c30-20 56-30 80-30s50 10 80 30M220 310c30 20 56 30 80 30s50-10 80-30" fill="none" stroke="#a9caff" stroke-width="3"/>
+<g fill="#fff" stroke="#dce8ff" stroke-width="3" filter="url(#s)"><rect x="56" y="105" width="105" height="82" rx="19"/><rect x="426" y="85" width="112" height="88" rx="20"/><rect x="440" y="350" width="104" height="84" rx="20"/><rect x="64" y="365" width="106" height="84" rx="20"/></g>
+<g fill="none" stroke="#2864d7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M84 135h49M84 151h35M84 167h27"/><path d="M462 116h42v31h-42zM472 147l-10 13v-13"/><path d="M466 377l25-12 25 12v22c0 14-12 24-25 29-13-5-25-15-25-29z"/><path d="M480 398l8 8 15-18"/><circle cx="117" cy="407" r="19"/><path d="M89 437c6-19 50-19 56 0"/></g>
+<g fill="none" stroke="#7fa8ed" stroke-width="3" stroke-dasharray="6 7"><path d="M160 150l75 45M425 145l-55 48M440 380l-35-50M170 395l58-55"/></g>
+<g fill="#f6bd4b"><circle cx="300" cy="60" r="8"/><circle cx="520" cy="260" r="7"/><circle cx="90" cy="270" r="7"/></g>
+</svg>
